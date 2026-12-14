@@ -1,6 +1,9 @@
+*.config.*
+*.log
+*.lock
+
 .*
+
 madrun.js
 
-yarn-error.log
 coverage
-*.config.*
