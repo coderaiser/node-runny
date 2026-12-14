@@ -22,7 +22,7 @@
     "eslint": "^10.0.0",
     "eslint-plugin-putout": "^32.0.0",
     "madrun": "^13.0.4",
-    "putout": "^41.19.0",
+    "putout": "^42.28.1",
     "supertape": "^12.4.0"
   },
   "scripts": {
